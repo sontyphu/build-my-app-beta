@@ -1,4 +1,4 @@
-﻿---
+---
 name: build-my-app-beta
 description: "Dẫn một người không biết lập trình tự làm ra một app, công cụ hay trang web của riêng mình qua 10 bước: xác định nhu cầu, định hình lại cho người dùng xác nhận, lập kế hoạch, xây đủ chức năng, tự kiểm và tự tối ưu, người dùng tự dùng thử, đổi phong cách giao diện theo mẫu, đưa lên mạng, cài thành app trên điện thoại, tự nghiệm thu. AI tự làm toàn bộ phần kỹ thuật, chỉ dừng ở những chỗ người dùng phải quyết. Dùng skill này khi người dùng nói 'tạo app mới', 'làm app', 'tôi muốn làm một công cụ', 'biến việc này thành app', 'làm tiếp app', 'app đang tới bước nào', 'làm bước 5', 'đổi giao diện app theo mẫu', 'đưa app lên mạng', 'cài app lên điện thoại', 'nghiệm thu app'."
 ---
