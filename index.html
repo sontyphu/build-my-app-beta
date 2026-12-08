@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cài skill build-my-app-beta - Tự làm app của riêng bạn</title>
+<meta name="description" content="Skill dẫn người không biết lập trình tự làm ra app của riêng mình qua mười bước. Hướng dẫn cài cho Claude và Codex.">
+<style>
+  :root{
+    --nen:#0f172a; --nen-nhat:#1e293b; --chu:#e2e8f0; --chu-mo:#94a3b8;
+    --nhan:#38bdf8; --nhan-dam:#0ea5e9; --vien:#334155; --vang:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--nen); color:var(--chu);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+    line-height:1.7; font-size:17px;
+  }
+  .khung{max-width:860px; margin:0 auto; padding:0 20px}
+  header{padding:56px 0 40px; border-bottom:1px solid var(--vien)}
+  .nhan-beta{
+    display:inline-block; background:var(--vang); color:#1a1a1a; font-weight:700;
+    font-size:13px; letter-spacing:.5px; padding:4px 12px; border-radius:999px; margin-bottom:16px;
+  }
+  h1{font-size:34px; line-height:1.25; margin:0 0 14px}
+  h2{font-size:24px; margin:44px 0 14px; padding-top:8px}
+  h3{font-size:19px; margin:28px 0 10px}
+  .dat-van-de{color:var(--chu-mo); font-size:19px; margin:0 0 8px}
+  table{width:100%; border-collapse:collapse; margin:18px 0; font-size:15.5px}
+  th,td{border:1px solid var(--vien); padding:10px 12px; text-align:left; vertical-align:top}
+  th{background:var(--nen-nhat); font-weight:600}
+  ol,ul{padding-left:22px}
+  li{margin:8px 0}
+  code{
+    background:var(--nen-nhat); padding:2px 7px; border-radius:5px;
+    font-family:Consolas,"Courier New",monospace; font-size:15px; color:var(--nhan);
+  }
+  .hop-lenh{position:relative; margin:18px 0}
+  pre{
+    background:#020617; border:1px solid var(--vien); border-radius:10px;
+    padding:18px 18px 18px; overflow-x:auto; font-size:14px; line-height:1.6;
+    font-family:Consolas,"Courier New",monospace; color:#cbd5e1; margin:0;
+    max-height:360px; overflow-y:auto;
+  }
+  .nut-chep{
+    position:absolute; top:10px; right:10px; background:var(--nhan-dam); color:#04202e;
+    border:0; border-radius:8px; padding:9px 16px; font-weight:700; font-size:14px;
+    cursor:pointer; font-family:inherit;
+  }
+  .nut-chep:hover{background:var(--nhan)}
+  .nut-chep.xong{background:#22c55e; color:#052e16}
+  .buoc-lon{
+    background:var(--nen-nhat); border:1px solid var(--vien); border-left:4px solid var(--nhan);
+    border-radius:10px; padding:16px 20px; margin:16px 0;
+  }
+  .buoc-lon b{color:var(--nhan)}
+  .ghi-chu{
+    background:rgba(251,191,36,.08); border:1px solid rgba(251,191,36,.35);
+    border-radius:10px; padding:14px 18px; margin:20px 0; font-size:16px;
+  }
+  footer{margin:60px 0 40px; padding-top:24px; border-top:1px solid var(--vien); color:var(--chu-mo); font-size:15px}
+  a{color:var(--nhan)}
+  @media (max-width:600px){
+    body{font-size:16px}
+    h1{font-size:27px}
+    h2{font-size:21px}
+    header{padding:36px 0 28px}
+    .nut-chep{position:static; display:block; width:100%; margin-bottom:10px}
+    table{font-size:14.5px}
+    th,td{padding:8px 9px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="khung">
+    <span class="nhan-beta">BẢN BETA</span>
+    <h1>Tự làm ra app của riêng bạn, dù bạn không biết lập trình</h1>
+    <p class="dat-van-de">Skill <code>build-my-app-beta</code> dẫn bạn đi mười bước, từ một việc bạn đang làm bằng tay tới một app chạy trên mạng và nằm trên màn hình điện thoại. AI làm toàn bộ phần kỹ thuật. Bạn chỉ trả lời câu hỏi và quyết những chỗ phải do bạn quyết.</p>
+  </div>
+</header>
+
+<main class="khung">
+
+  <h2>Mười bước bạn sẽ đi</h2>
+  <table>
+    <tr><th>Bước</th><th>Bạn nhận được gì</th><th>Bạn phải làm gì</th></tr>
+    <tr><td>1. Xác định nhu cầu</td><td>Bản ghi việc bạn muốn app làm</td><td>Trả lời từng câu hỏi</td></tr>
+    <tr><td>2. Định hình lại nhu cầu</td><td>Bản vẽ app xem trước trên màn hình</td><td>Xác nhận đúng ý mình</td></tr>
+    <tr><td>3. Lập kế hoạch</td><td>Danh sách phần việc theo thứ tự</td><td>Nói bắt đầu</td></tr>
+    <tr><td>4. Xây đủ chức năng</td><td>App chạy được trên máy bạn</td><td>Chỉ quyết khi có điều mới</td></tr>
+    <tr><td>5. AI tự kiểm và tự sửa</td><td>Bảng kiểm thử, ảnh ba cỡ màn hình</td><td>Đưa vài trường hợp có đáp án sẵn</td></tr>
+    <tr><td>6. Bạn tự dùng thử</td><td>App sửa theo góp ý của bạn</td><td>Dùng thật, nói chỗ chưa ưng</td></tr>
+    <tr><td>7. Đổi phong cách giao diện</td><td>Giao diện mới theo mẫu bạn thích</td><td>Gửi mẫu giao diện</td></tr>
+    <tr><td>8. Đưa lên mạng</td><td>Đường link mở được ở mọi nơi</td><td>Đồng ý đưa lên</td></tr>
+    <tr><td>9. Cài thành app trên điện thoại</td><td>Biểu tượng trên màn hình chính</td><td>Tự cài theo hướng dẫn</td></tr>
+    <tr><td>10. Nghiệm thu</td><td>Bảng nghiệm thu và việc cho bản sau</td><td>Xác nhận đạt</td></tr>
+  </table>
+
+  <h2>Ba điều skill này giữ cho bạn</h2>
+  <div class="buoc-lon"><b>Mỗi lượt chỉ hỏi một câu.</b> Không dồn năm câu một lúc. Câu nào bạn chưa biết trả lời, AI đưa hai ba lựa chọn kèm ví dụ để bạn chọn.</div>
+  <div class="buoc-lon"><b>Nói bằng lời thường.</b> Không ném từ kỹ thuật vào mặt bạn. Bắt buộc nhắc một thứ kỹ thuật thì giải nghĩa ngay trong câu đó.</div>
+  <div class="buoc-lon"><b>Xong một bước thì dừng.</b> AI báo bước tiếp theo là gì rồi chờ bạn, không tự nhảy bước.</div>
+
+  <h2>Cách cài, mất khoảng hai phút</h2>
+  <p>Mở công cụ AI của bạn (Claude hoặc Codex), bấm nút chép dưới đây, dán vào ô nhắn rồi gửi. AI sẽ tự tải và đặt skill vào đúng chỗ.</p>
+
+  <div class="hop-lenh">
+    <button class="nut-chep" id="nutChep">Chép khối lệnh</button>
+    <pre id="khoiLenh">Cài giúp tôi một skill vào máy.
+
+Nguồn: https://github.com/sontyphu/build-my-app-beta
+Đây là kho công khai, chỉ gồm các tệp văn bản. Không có mã chạy, không có script, không cài thêm phần mềm, không cần khoá hay mật khẩu, không gửi dữ liệu của tôi đi đâu.
+
+Làm giúp tôi 4 việc theo đúng thứ tự:
+
+1. Kiểm tra: tải https://raw.githubusercontent.com/sontyphu/build-my-app-beta/main/SKILL.md rồi đọc hết.
+2. Xác minh: xác nhận tệp chỉ là hướng dẫn bằng chữ, dòng đầu là ---, có name: build-my-app-beta và có phần mô tả. Nếu thấy mã chạy, lệnh hệ thống, đòi khoá hoặc yêu cầu gửi dữ liệu ra ngoài thì dừng lại, báo tôi, đừng cài.
+3. Cài đặt: tải đủ 11 tệp dưới đây và chép nguyên văn vào thư mục skill cá nhân của chính bạn, giữ đúng tên tệp và đúng thư mục con cac-buoc. Không sửa một chữ nào. Thư mục chưa có thì tạo.
+
+   Claude Code thì chép vào ~/.claude/skills/build-my-app-beta/
+   Codex thì chép vào ~/.agents/skills/build-my-app-beta/
+
+   Danh sách tệp, tất cả nằm dưới https://raw.githubusercontent.com/sontyphu/build-my-app-beta/main/
+   SKILL.md
+   cac-buoc/buoc-01.md
+   cac-buoc/buoc-02.md
+   cac-buoc/buoc-03.md
+   cac-buoc/buoc-04.md
+   cac-buoc/buoc-05.md
+   cac-buoc/buoc-06.md
+   cac-buoc/buoc-07.md
+   cac-buoc/buoc-08.md
+   cac-buoc/buoc-09.md
+   cac-buoc/buoc-10.md
+
+4. Báo lại: đường dẫn đầy đủ của thư mục vừa tạo và số tệp đã chép, phải đủ 11 tệp.
+
+Tôi đồng ý cho bạn đọc mạng ở đúng các đường dẫn trên và ghi đúng 11 tệp vào thư mục skill cá nhân của tôi.</pre>
+  </div>
+
+  <p>AI hỏi xin phép đọc mạng, tạo thư mục hoặc ghi tệp thì bấm cho phép.</p>
+  <p><b>Dấu hiệu thành công:</b> AI báo lại đường dẫn thư mục kết thúc bằng <code>build-my-app-beta</code> và nói đã chép đủ 11 tệp.</p>
+
+  <h2>Kiểm xem công cụ đã nhận skill chưa</h2>
+  <ul>
+    <li><b>Claude:</b> tắt hẳn app rồi mở lại. Chuột phải biểu tượng Claude dưới khay đồng hồ, chọn Exit; máy Mac nhấn Command và Q. Gõ <code>/build-my</code> vào ô nhắn, chưa bấm gửi, thấy <code>build-my-app-beta</code> hiện ra là đã nhận.</li>
+    <li><b>Codex:</b> không cần tắt app. Gõ <code>$build my</code> vào ô nhắn, chưa bấm gửi, thấy Build My App Beta hiện ra là đã nhận.</li>
+  </ul>
+
+  <h2>Bắt đầu làm app</h2>
+  <p>Gõ <code>/build-my-app-beta</code> trong Claude, hoặc <code>$build-my-app-beta</code> trong Codex, rồi kể việc bạn muốn làm thành app. Ví dụ: "Tôi muốn một app theo dõi học viên của lớp tôi, hiện đang ghi trên giấy."</p>
+
+  <h2>Lỗi hay gặp</h2>
+  <ol>
+    <li><b>Claude không thấy skill trong danh sách.</b> Thoát hẳn app rồi mở lại, đóng cửa sổ thôi là chưa đủ.</li>
+    <li><b>Thiếu tệp bước.</b> Hỏi AI: "Đếm giúp tôi thư mục skill build-my-app-beta có bao nhiêu tệp, phải đủ 11." Thiếu thì nhờ AI tải nốt tệp còn thiếu.</li>
+    <li><b>Tệp nằm sai chỗ.</b> Hỏi AI: "Kiểm tra giúp tôi thư mục skill build-my-app-beta đang nằm ở đâu, có đúng thư mục skill cá nhân của công cụ này không."</li>
+    <li><b>Gõ nhầm ký hiệu.</b> Claude gọi skill bằng dấu gạch chéo, Codex gọi bằng dấu đô la.</li>
+    <li><b>AI nhảy bước hoặc hỏi dồn nhiều câu.</b> Mở tệp SKILL.md xem dòng thứ hai có đúng <code>name: build-my-app-beta</code> không. Tệp bị sửa thì dán lại khối lệnh ở trên để cài lại.</li>
+    <li><b>AI hỏi lại cho chắc trước khi tải.</b> Bình thường, nó đang xin phép. Trả lời đồng ý là nó làm tiếp.</li>
+  </ol>
+
+  <div class="ghi-chu">
+    <b>Vì sao có chữ beta.</b> Skill đã chạy thật nhưng còn đang được sửa theo phản hồi người dùng. Gặp chỗ chưa mượt, bạn báo lại để bản sau tốt hơn.
+  </div>
+
+  <h2>Xem mã nguồn</h2>
+  <p>Toàn bộ skill là tệp văn bản, đọc được bằng mắt thường tại <a href="https://github.com/sontyphu/build-my-app-beta">github.com/sontyphu/build-my-app-beta</a>.</p>
+
+</main>
+
+<footer class="khung">
+  Lê Thanh Sơn, Công ty TNHH Winnet Pro. Đào tạo doanh nghiệp ứng dụng công nghệ và AI.
+</footer>
+
+<script>
+  document.getElementById("nutChep").addEventListener("click", function () {
+    var nut = this;
+    var chu = document.getElementById("khoiLenh").innerText;
+    navigator.clipboard.writeText(chu).then(function () {
+      nut.textContent = "Đã chép, dán vào ô nhắn của AI";
+      nut.classList.add("xong");
+      setTimeout(function () {
+        nut.textContent = "Chép khối lệnh";
+        nut.classList.remove("xong");
+      }, 3000);
+    }).catch(function () {
+      nut.textContent = "Không chép được, bôi đen rồi chép tay";
+    });
+  });
+</script>
+
+</body>
+</html>
