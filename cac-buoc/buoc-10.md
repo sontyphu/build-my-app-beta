@@ -20,7 +20,7 @@
 | Sửa tiếp được không? | Bản lưu của app nằm trên GitHub |
 
 2. Câu nào chưa đạt: nói quay lại bước nào để sửa, hỏi người dùng có làm ngay không.
-3. Ghi kết quả vào `NGHIEM-THU.md`, kèm danh sách việc cho phiên bản 2 lấy từ nhóm "Bổ sung ở phiên bản 2" trong `dinh-hinh.md` và các góp ý chưa làm.
+3. Ghi kết quả vào `nghiem-thu.md`, kèm danh sách việc cho phiên bản 2 lấy từ nhóm "Bổ sung ở phiên bản 2" trong `dinh-hinh.md` và các góp ý chưa làm.
 4. Gợi ý việc tiếp theo cho người dùng:
    - Làm phiên bản 2: nói các chức năng muốn thêm, bạn cập nhật bản định hình (Bước 2) rồi đi lại Bước 3 đến Bước 6.
    - Gửi đường link cho ba người dùng thật, ghi chỗ họ vướng, rồi sửa như Bước 6.
@@ -30,4 +30,4 @@
 - Chờ người dùng trả lời các câu cần họ xác nhận.
 
 ## Thế nào là xong
-- Có `NGHIEM-THU.md`, người dùng xác nhận đạt hoặc đã biết phải quay lại bước nào. Ghi `tien-do.md`: cả 10 bước đã xong.
+- Có `nghiem-thu.md`, người dùng xác nhận đạt hoặc đã biết phải quay lại bước nào. Ghi `tien-do.md`: cả 10 bước đã xong.

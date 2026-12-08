@@ -9,7 +9,7 @@
 1. Làm lần lượt hết các lượt trong `ke-hoach.md`, không dừng chờ người dùng sau mỗi lượt.
 2. Mỗi lượt xong, tự chạy thử đúng cách kiểm đã ghi cho lượt đó rồi mới sang lượt sau. Có trang tự kiểm cho phép tính thì chạy lại trang đó sau mỗi lượt.
 3. Gặp điều bản định hình chưa nói: nếu chọn theo hướng an toàn được (không mất dữ liệu, không đổi ý người dùng) thì tự chọn và ghi lại để báo cuối bước; nếu ảnh hưởng tới cách người dùng làm việc thì dừng hỏi.
-4. Làm kèm một tệp `HUONG-DAN.md` một trang: mở app thế nào, mỗi màn hình dùng làm gì, sao lưu ra sao.
+4. Làm kèm một tệp `huong-dan.md` một trang: mở app thế nào, mỗi màn hình dùng làm gì, sao lưu ra sao.
 5. Có dữ liệu mẫu để thử thì cho nạp bằng một nút riêng và có nút xoá dữ liệu mẫu; không tự nạp khi người dùng mở app.
 
 ## Nối Google Sheet (chỉ khi kế hoạch có lượt này)
